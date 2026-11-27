@@ -1,0 +1,3 @@
+# HackCell v0.1 — standard library only. No third-party deps yet.
+# External tools (nmap, nuclei, subfinder, httpx) are separate free
+# binaries, checked at runtime by `check-tools`, not pip packages.

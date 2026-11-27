@@ -1,0 +1,4 @@
+# Allowed scan targets — one per line, exact hostnames only.
+# Nothing may be scanned unless it is listed here, in this exact form.
+# Add a target only when you have written authorisation for it.
+scanme.nmap.org
