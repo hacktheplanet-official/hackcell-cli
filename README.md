@@ -1,3 +1,5 @@
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 # HackCell — CLI (v0.1)
 
 Beginner-friendly AI pentesting agent, CLI-first, RedCell-style.
